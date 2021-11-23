@@ -3,3 +3,4 @@
 ## Exercises for homework:
 - Ruby:
   - [Lesson 1.2](https://github.com/NickUkraine24/ruby_school/wiki/Lesson-1.2)
+  - [Lesson 2.1](https://github.com/NickUkraine24/ruby_school/wiki/Lesson-2.1)
