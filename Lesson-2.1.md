@@ -27,7 +27,7 @@ else
 end
 ```
 
-### Notes
+# Notes
 - Please, divide tasks by comments as this example: [https://ideone.com/Bjq6yK](https://ideone.com/Bjq6yK)
 
 # Links:
