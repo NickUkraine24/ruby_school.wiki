@@ -29,4 +29,4 @@ b = 3
 - Comments in Ruby: [https://www.rubyguides.com/2019/02/ruby-comments-explained/](https://www.rubyguides.com/2019/02/ruby-comments-explained/)
 
 # ❗️❗️❗️Important❗️❗️❗️
-- Please, pass this test for checking your English: [https://softserve.academy/mod/quiz/view.php?id=2540](https://softserve.academy/mod/quiz/view.php?id=2540)
+- Please, pass this test for checking your English: [https://softserve.academy/mod/quiz/view.php?id=9079](https://softserve.academy/mod/quiz/view.php?id=9079)
