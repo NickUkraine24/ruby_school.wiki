@@ -10,7 +10,7 @@ person = { name: 'Den', age: 23, position: 'mentor' }
 4. Write an exception for the `StandardError` error when you write an unknowing method like `mmm`. In **rescue** print "This is StandardError" and **message of error**.
 
 # Notes
-- Merge with [`main` branch](https://github.com/NickUkraine24/ruby_crash_course/wiki/Lesson-1.2#git).
+- Merge with [`main` branch](https://github.com/NickUkraine24/ruby_school/wiki/Lesson-1.2#git).
 - If you don't pass the English test, please pass [this test](https://github.com/NickUkraine24/ruby_school/wiki/Lesson-2.2#%EF%B8%8F%EF%B8%8F%EF%B8%8Fimportant%EF%B8%8F%EF%B8%8F%EF%B8%8F).
 
 # Links
