@@ -7,7 +7,7 @@
 5. Create a method called `info_with_kwargs` with a similar flow as **task number 4** but using **kwargs** parameters and print these parameters using **interpolation**.
 
 # Notes
-- Merge with [`main` branch](https://github.com/NickUkraine24/ruby_crash_course/wiki/Lesson-1.2#git).
+- Merge with [`main` branch](https://github.com/NickUkraine24/ruby_school/wiki/Lesson-1.2#git).
 
 # Links
 - Ruby Methods: [https://www.tutorialspoint.com/ruby/ruby_methods.htm](https://www.tutorialspoint.com/ruby/ruby_methods.htm)
