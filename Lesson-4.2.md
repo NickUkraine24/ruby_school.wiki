@@ -16,3 +16,4 @@
 - SQL for beginners (Russian) [https://www.youtube.com](https://www.youtube.com/watch?v=lapMmGGFS7k&list=PL0lO_mIqDDFVnLvR39VpEtphQ8bPJ-xR9&ab_channel=%D0%93%D0%BE%D1%88%D0%B0%D0%94%D1%83%D0%B4%D0%B0%D1%80%D1%8C)
 - SQL for beginners in 60 minutes [https://www.youtube.com](https://www.youtube.com/watch?v=p3qvj9hO_Bo&ab_channel=WebDevSimplified)
 - W3school SQL tutorial [https://www.w3schools.com/sql/](https://www.w3schools.com/sql/)
+- MySQL 8 course [https://www.youtube.com](https://m.youtube.com/playlist?list=PLOQDek48BpZFeW02dfJM77FY4Fp5ilJ6n)
