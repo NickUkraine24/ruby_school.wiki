@@ -7,6 +7,7 @@
 - Merge with [`main` branch](https://github.com/NickUkraine24/ruby_school/wiki/Lesson-1.2#git).
 
 # Links
+- Ruby on Rails repository [https://github.com/rails/rails](https://github.com/rails/rails)
 - Ruby Regular Expressions (guide) [https://www.tutorialspoint.com/ruby/ruby_regular_expressions.htm](https://www.tutorialspoint.com/ruby/ruby_regular_expressions.htm)
 - Rubular [https://rubular.com/](https://rubular.com/)
 - ASCII codes [https://www.asciitable.com/](https://www.asciitable.com/)
