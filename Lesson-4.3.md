@@ -8,7 +8,7 @@ class Confection
   end
 end
 ```
-2. In the [previous HW 4.1 task #3]https://github.com/NickUkraine24/ruby_school/wiki/Lesson-4.1#hw) we created a `Rectangle` class. You need to create a subclass of `Rectangle`, named `Square`. `Square` should **override** the `width=` method to set both the `width` and `height` to the given value when called. It should do the same with the `height=` method (**Don’t worry** about checking whether the values are **negative**). All other methods should be **inherited** from `Rectangle`. The `area` method should work **without** any need to override it.
+2. In the [previous HW 4.1 task #3](https://github.com/NickUkraine24/ruby_school/wiki/Lesson-4.1#hw) we created a `Rectangle` class. You need to create a subclass of `Rectangle`, named `Square`. `Square` should **override** the `width=` method to set both the `width` and `height` to the given value when called. It should do the same with the `height=` method (**Don’t worry** about checking whether the values are **negative**). All other methods should be **inherited** from `Rectangle`. The `area` method should work **without** any need to override it.
 
 # Notes
 - Merge with [`main` branch](https://github.com/NickUkraine24/ruby_school/wiki/Lesson-1.2#git).
