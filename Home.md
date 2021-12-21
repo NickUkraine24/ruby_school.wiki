@@ -14,3 +14,4 @@
 - Ruby on Rails:
   - [Lesson 5.2](https://github.com/NickUkraine24/ruby_school/wiki/Lesson-5.2)
   - [Lesson 5.3](https://github.com/NickUkraine24/ruby_school/wiki/Lesson-5.3)
+  - [Lesson 6.1](https://github.com/NickUkraine24/ruby_school/wiki/Lesson-6.1)
