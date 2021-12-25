@@ -13,4 +13,4 @@
 ```
 
 # Links
-- Ruby on Rails CRUD Tutorial: [https://medium.com/@nancydo7/ruby-on-rails-crud-tutorial-899117710c7a](https://medium.com/@nancydo7/ruby-on-rails-crud-tutorial-899117710c7a).
+- Ruby on Rails CRUD Tutorial: [https://medium.com](https://medium.com/@nancydo7/ruby-on-rails-crud-tutorial-899117710c7a).
