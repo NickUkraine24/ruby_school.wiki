@@ -16,3 +16,4 @@
   - [Lesson 5.3](https://github.com/NickUkraine24/ruby_school/wiki/Lesson-5.3)
   - [Lesson 6.1](https://github.com/NickUkraine24/ruby_school/wiki/Lesson-6.1)
   - [Lesson 6.2](https://github.com/NickUkraine24/ruby_school/wiki/Lesson-6.2)
+  - [Lesson 6.3](https://github.com/NickUkraine24/ruby_school/wiki/Lesson-6.3)
